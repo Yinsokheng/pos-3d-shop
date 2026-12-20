@@ -1,0 +1,14 @@
+# Java / Maven build output
+/backend/target/
+
+# React dependencies and build output
+/frontend/node_modules/
+/frontend/dist/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
